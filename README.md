@@ -77,6 +77,3 @@ listed in `frontend/README.md`.
 - API reference: `backend/API_ENDPOINTS.md`
 - Frontend walkthrough and screenshots: `frontend/documentation/DOCUMENTATION.md`
 - Frontend interface screenshots: `frontend/documentation/`
-#� �i�n�v�e�n�t�o�r�y�-�f�u�l�l�s�t�a�c�k�
-�
-�
